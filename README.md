@@ -1,5 +1,9 @@
 #  Lane Detection
 
+**Submitted by Dhayalaprabu.S · 212224230065**
+
+Source notebook and materials from [Harisha1708/lane-detection](https://github.com/Harisha1708/lane-detection).
+
 ##  Aim
 
 To implement a basic lane detection pipeline using OpenCV by completing missing code segments at specified locations.
